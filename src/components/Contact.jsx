@@ -16,8 +16,8 @@ export default function Contact() {
                             </div>
                             <div>
                                 <h4 className="font-medium text-gray-700">Email</h4>
-                                <a href="mailto:debbenikitha@gmail.com" className="text-gray-600 hover:text-indigo-600">
-                                    debbenikitha@gmail.com
+                                <a href="mailto:dnikitha1006@gmail.com" className="text-gray-600 hover:text-indigo-600">
+                                    dnikitha1006@gmail.com
                                 </a>
                             </div>
                         </div>
@@ -88,7 +88,7 @@ export default function Contact() {
 
                     <div className="space-y-4">
                         <a
-                            href="mailto:debbenikitha@gmail.com"
+                            href="mailto:dnikitha1006@gmail.com"
                             className="inline-block w-full text-center bg-white text-indigo-600 font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition"
                         >
                             Email Me Now
